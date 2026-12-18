@@ -39,4 +39,4 @@ major launches around the late-year peak.
 netflix.csv from the Scaler assignment. Add the Kaggle link here if public.
 
 ## Author
-Geetha | LinkedIn: add your link
+Geetha
